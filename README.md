@@ -3,7 +3,7 @@
 **Examen Final — Desarrollo Frontend**  
 **Instituto Profesional San Sebastián**  
 **Integrante:** Flores José  
-**Fecha:** Junio 2025
+**Fecha:** Junio 2026
 
 ---
 
